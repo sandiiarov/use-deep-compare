@@ -1,7 +1,7 @@
 {
   "name": "use-deep-compare",
   "version": "1.3.0",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "description": "React hooks, except using deep comparison on the inputs, not reference equality",
   "homepage": "https://github.com/sandiiarov/use-deep-compare",
   "repository": {

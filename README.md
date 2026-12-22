@@ -3,7 +3,7 @@
 <!-- prettier-ignore-start -->
 [![version][version-badge]][package]
 [![downloads][downloads-badge]][npmtrends]
-[![MIT License][license-badge]][license]
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 <!-- prettier-ignore-end -->
 
 **Use Deep Compare** - React hooks, except using deep comparison on the inputs, not reference equality.
@@ -141,6 +141,4 @@ To receive eslint warnings about missing array dependencies, just like for stand
 [package]: https://www.npmjs.com/package/use-deep-compare
 [downloads-badge]: https://img.shields.io/npm/dt/use-deep-compare.svg
 [npmtrends]: http://www.npmtrends.com/use-deep-compare
-[license-badge]: https://img.shields.io/npm/l/use-deep-compare.svg
-[license]: https://github.com/sandiiarov/use-deep-compare/blob/master/LICENSE
 <!-- prettier-ignore-end -->
